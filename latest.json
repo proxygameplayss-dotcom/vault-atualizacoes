@@ -1,13 +1,13 @@
 {
-  "version": "2.0.4",
-  "notes": "Tela de novidades depois de cada atualização. Primeira versão entregue pelo próprio Vault, sem instalador.",
+  "version": "3.0.0",
+  "notes": "Vault 3.0\n- Prateleiras que você organiza: Favoritos, Continuar jogando, Pausados, Abandonados e suas coleções\n- Página de cada jogo com fundo dinâmico, sessões, conquistas e opções de inicialização\n- Editor de artes (pôster, banner e fundo) com recorte e Google Imagens\n- Modo console para TV e controle\n- Temas Aurora, OLED e Console, com cores, fontes, cantos e espaçamento\n- Perfis de desempenho Leve, Equilibrado e Cinemático\n- Descobrir sugere a partir de vários jogos seus\n- Modo apresentação, PIN e acessibilidade",
   "electron": "45.6.1",
   "files": [
     {
       "path": "resources/app.asar",
-      "url": "v2.0.4/app.asar",
-      "sha256": "78bdd41586447c6408586d9ddc45139a3871967dfec5ddc8c15019a32783b83a",
-      "size": 562820
+      "url": "v3.0.0/app.asar",
+      "sha256": "a9a6416fde23123fafff9fae977c58c9d33da2528b4f2579b0b72a0fea89a886",
+      "size": 746274
     }
   ]
 }
