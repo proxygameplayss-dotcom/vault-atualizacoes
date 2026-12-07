@@ -1,0 +1,13 @@
+{
+  "version": "2.0.4",
+  "notes": "Tela de novidades depois de cada atualização. Primeira versão entregue pelo próprio Vault, sem instalador.",
+  "electron": "45.6.1",
+  "files": [
+    {
+      "path": "resources/app.asar",
+      "url": "v2.0.4/app.asar",
+      "sha256": "78bdd41586447c6408586d9ddc45139a3871967dfec5ddc8c15019a32783b83a",
+      "size": 562820
+    }
+  ]
+}
