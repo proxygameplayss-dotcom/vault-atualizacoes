@@ -1,13 +1,13 @@
 {
-  "version": "3.0.1",
-  "notes": "Vault 3.0.1\n- DLCs da Steam não aparecem mais como jogos\n- Controle por Bluetooth (e controles genéricos) reconhecido\n- FPS corrigido para a versão nova do medidor\n- Editor de artes mais simples, com prévia do banner e do fundo\n- Apagar coleções pelas prateleiras ou em Privacidade\n- Gemas nos temas Aurora, OLED e Console e abas dos ajustes numa linha\n- Corrigida a página de jogo que piscava ao rolar a biblioteca",
+  "version": "3.0.2",
+  "notes": "Vault 3.0.2\n- Contas da Xbox, GOG e Battle.net\n- Jogos instalados da Epic aparecem como instalados\n- Descobrir com destaques da Epic, GOG, Xbox e Battle.net\n- Perfil novo, com nível, curiosidades e selos\n- Modo console: o destaque mostra o jogo selecionado\n- Tela cheia sem botões de janela (F11 sai)\n- FPS reconhece o jogo com outro nome de .exe e mostra o que mediu\n- Modo de compatibilidade de vídeo para a tela que pisca\n- Temas Turmalina, Granada e Tanzanita",
   "electron": "45.6.1",
   "files": [
     {
       "path": "resources/app.asar",
-      "url": "v3.0.1/app.asar",
-      "sha256": "4f5bb41e6a56694ac3599729a0267018aafde36ee0735e00d30131c58e847907",
-      "size": 757615
+      "url": "v3.0.2/app.asar",
+      "sha256": "f80ee0959f77902b295c56ea788e488d1de626d81f54d7de316fa05093870a6f",
+      "size": 797479
     }
   ]
 }
