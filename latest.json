@@ -1,13 +1,13 @@
 {
-  "version": "3.0.3",
-  "notes": "Vault 3.0.3\n- Abertura nova, Let's play e Biblioteca toda vez que abre (também no console)\n- GTA V Enhanced e outros jogos da Epic; jogos em todos os discos (SSD e HD)\n- FPS com uma permissão única do Windows, sem reiniciar\n- Perfil mais limpo, com as peças do seu computador\n- Trocar saída e entrada de som do Windows em Ajustes > Sons\n- Menos efeitos pesados para a tela não piscar",
+  "version": "3.0.4",
+  "notes": "Corrige o erro EBUSY fps.csv que fechava o Vault. Perfil bonito de volta e personalizável. Seu computador resumido com GB usados e livres. Sons com a saída do tamanho certo.",
   "electron": "45.6.1",
   "files": [
     {
       "path": "resources/app.asar",
-      "url": "v3.0.3/app.asar",
-      "sha256": "6c7a060d738fccb2252f15a55ceb2fac8078a872be661fe8b701a32cb5ca3707",
-      "size": 842674
+      "url": "v3.0.4/app.asar",
+      "sha256": "3b8f04fee19a2301e3d594ca38d122177062620475c8a00d3b2249b687a3aad0",
+      "size": 856365
     }
   ]
 }
